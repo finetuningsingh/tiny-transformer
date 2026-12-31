@@ -1,0 +1,13 @@
+# Keep local files out of this static site. List new public files explicitly.
+/*
+!/.gitignore
+!/.nojekyll
+!/LICENSE
+!/README.md
+!/index.html
+!/styles.css
+!/app.js
+!/toy-decoder-data.js
+!/toy-decoder-math.js
+!/toy-decoder-scenes.js
+!/verify_trace.py

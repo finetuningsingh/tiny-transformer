@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiny Transformer · A next-token prediction in 16 steps</title>
+  <meta name="description" content="Step through a decoder-only transformer, from three input tokens to the next-token probabilities. Inspect every matrix in the browser." />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>Tiny Transformer</h1>
+      <p class="tag">Follow one prediction through a single layer and one attention head.</p>
+    </div>
+    <div id="headline" class="headline"></div>
+  </header>
+
+  <nav id="crumbs" class="crumbs" aria-label="Jump to section"></nav>
+
+  <main class="scene">
+    <div class="scene-head">
+      <div>
+        <h2 id="scene-title" aria-live="polite"></h2>
+        <p id="scene-subtitle" class="subtitle"></p>
+      </div>
+      <span id="counter" class="counter"></span>
+    </div>
+    <section id="stage" class="stage" aria-labelledby="scene-title" tabindex="0"></section>
+  </main>
+
+  <footer class="controls">
+    <div class="btns">
+      <button id="prev" class="btn">◀ Prev</button>
+      <button id="play" class="btn primary">▶ Play</button>
+      <button id="next" class="btn">Next ▶</button>
+      <button id="reset" class="btn ghost">⟲ Reset</button>
+    </div>
+    <div role="group" id="dots" class="dots" aria-label="scene selector"></div>
+    <div class="keyhint">← → Step · Space Play · Home / End Jump</div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
